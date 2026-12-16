@@ -1,1 +1,1 @@
-# Pathways_To_Scholarships_FinalProject
+# Pathways to Scholarships
